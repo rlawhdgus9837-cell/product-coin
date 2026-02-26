@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>코인선물 가이드 | Crypto Futures Basics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">CRYPTO<span>FUTURES</span></div>
+            <ul>
+                <li><a href="#basics">기초</a></li>
+                <li><a href="#leverage">레버리지</a></li>
+                <li><a href="#risk">리스크 관리</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1>코인선물 거래의<br><span class="highlight">모든 것</span></h1>
+                <p>기초부터 리스크 관리까지, 안전한 거래를 위한 가이드</p>
+                <div class="cta-group">
+                    <a href="#basics" class="btn primary">시작하기</a>
+                    <a href="#leverage" class="btn secondary">레버리지 알아보기</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glow-sphere"></div>
+            </div>
+        </section>
+
+        <section id="basics" class="container">
+            <h2>핵심 개념</h2>
+            <div class="concept-grid">
+                <concept-card 
+                    title="선물 거래란?" 
+                    description="미래의 특정 시점에 정해진 가격으로 자산을 사고팔기로 하는 계약입니다."
+                    icon="📄">
+                </concept-card>
+                <concept-card 
+                    title="롱 (Long)" 
+                    description="가격 상승을 예상하고 매수하는 포지션입니다."
+                    icon="📈"
+                    trend="up">
+                </concept-card>
+                <concept-card 
+                    title="숏 (Short)" 
+                    description="가격 하락을 예상하고 매도하는 포지션입니다."
+                    icon="📉"
+                    trend="down">
+                </concept-card>
+            </div>
+        </section>
+
+        <section id="leverage" class="container">
+            <h2>레버리지의 이해</h2>
+            <div class="info-box">
+                <div class="info-content">
+                    <h3>작은 돈으로 큰 수익을?</h3>
+                    <p>레버리지는 거래소로부터 자금을 빌려 자신의 증거금보다 더 큰 규모의 거래를 하는 것을 의미합니다.</p>
+                    <ul class="feature-list">
+                        <li><strong>10x 레버리지:</strong> 내 돈 100만원으로 1000만원어치 코인을 사는 효과</li>
+                        <li><strong>수익 극대화:</strong> 가격이 1%만 올라도 10%의 수익 (10x 기준)</li>
+                        <li><strong>청산 위험:</strong> 가격이 반대로 움직일 경우 원금을 모두 잃을 수 있음</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="risk" class="container">
+            <h2>안전한 거래를 위한 수칙</h2>
+            <div class="risk-grid">
+                <div class="risk-card">
+                    <span class="badge">필수</span>
+                    <h3>Stop Loss (손절매)</h3>
+                    <p>예상과 다르게 가격이 움직일 때, 자동으로 포지션을 종료하여 손실을 제한합니다.</p>
+                </div>
+                <div class="risk-card">
+                    <span class="badge">권장</span>
+                    <h3>분할 매수/매도</h3>
+                    <p>한 번에 모든 자금을 투입하지 않고, 여러 번에 나누어 진입하여 평균 단가를 조절합니다.</p>
+                </div>
+                <div class="risk-card">
+                    <span class="badge warning">주의</span>
+                    <h3>고배율 금지</h3>
+                    <p>20배 이상의 고배율은 아주 작은 변동성에도 청산될 위험이 매우 높습니다.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Crypto Futures Guide. 본 사이트는 교육용이며 투자 권유가 아닙니다.</p>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
